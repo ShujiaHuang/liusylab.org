@@ -20,52 +20,6 @@ organizations:
 # Short bio (displayed in user profile at end of posts)
 bio: Principal Investigator of MONN (https://monn.pheweb.com/)
 
-# interests:
-# - Systematic Epidemiological Research Based on Medical Big Data/Genetic basis of phenotypes, behaviors and diseases 
-# - Genetics and evolution
-# - Bioinformatics algorithm development
-
-
-# education:
-#   courses:
-#   - course: PhD in Bioinformatics
-#     institution: Bioinformatics Center, University of Copenhagen
-#     supervisor: Profs. Anders Krogh & Anders Albrechtsen
-#     year: 2015/05 — 2017/12
-
-#   - course: MSc in Bioinformatics
-#     institution: Bioinformatics Center, University of Copenhagen
-#     supervisor: Profs. Anders Krogh
-#     year: 2012/09 — 2015/04
-
-#   - course: BSc in Ecology
-#     institution: Department of Life Science, Sun Yat-sen University
-#     year: 2007/09 —— 2011/07;
-
-
-# certification:
-#   certificates:
-#     - certificate: Shenzhen Overseas High-Caliber Personnel (B class)
-#       institution: Shenzhen Science and Technology Innovation Committee
-#       validity: 2018
-#       link: 
-
-#     - certificate: 2018 Important Scientific Research Achievement Award
-#       institution: BGI-Shenzhen Life Science Institute
-#       validity: 2018
-#       link: 
-
-#     - certificate: Danish Government Scholarship (Fully-Funded)
-#       institution: University of Copenhagen
-#       validity: 2012-2014
-#       link: https://studies.ku.dk/masters/tuition-fees--scholarships/scholarships--loans-at-ucph/danish-government-scholarships/
-
-#     - certificate: Chinese National Governmental Scholarship (3 consecutive years)
-#       institution: Sun Yat-sen University
-#       validity: 2007-2010
-#       link: https://xxgk.sysu.edu.cn/article/219
-
-
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
@@ -86,10 +40,6 @@ social:
 - icon: orcid
   icon_pack: ai
   link: https://orcid.org/0000-0001-6780-9419
-
-- icon: researchgate
-  icon_pack: fab
-  link: https://www.researchgate.net/profile/Siyang-Liu-15
 
 - icon: github
   icon_pack: fab
@@ -117,9 +67,9 @@ organizations:
 
 **Biography**
 
-Dr. Siyang Liu is a tenured Associate Professor of Medical Bioinformatics at Zhongshan School of Medicine, Sun Yat-sen University. She received her BSc in Biology from Sun Yat-sen University in 2011, followed by an MSc and a PhD in Bioinformatics from the University of Copenhagen in 2015 and 2017, respectively. Before joining Sun Yat-sen University in 2021, she held positions as a Senior Bioinformatics Engineer and Senior Research Scientist at BGI.
+Dr. Siyang Liu is a tenured Associate Professor of statistical genetics and biomedical informatics at Zhongshan School of Medicine, Sun Yat-sen University. She received her BSc in Biology from Sun Yat-sen University in 2011, and her MSc (2015) and PhD (2017) in Bioinformatics from the University of Copenhagen. Before joining Sun Yat-sen University in 2021, she held positions as a Senior Bioinformatics Engineer and a Senior Research Scientist at BGI.
 
-Her research focuses on developing and applying large-scale data analytics, statistical genetics, and bioinformatics methods to elucidate disease mechanisms and advance therapeutic discovery, with a particular interest in major diseases affecting women and children. She has led research projects supported by the National Natural Science Foundation of China (NSFC) and Innovation Fund Denmark (Innovationsfonden). As a (co-)first or corresponding author, she has published her work in prestigious journals such as Cell, Nature, Nature Genetics, Blood, the Journal of Hepatology, and Nature Communications.
+Her research focuses on developing and applying statistical genetics, bioinformatics, and large-scale data analytics methods to dissect disease etiology and pathogenesis and to inform precision prevention and treatment strategy, with a particular interest in major diseases affecting women and children. She has led research projects supported by the National Natural Science Foundation of China (NSFC) and Innovation Fund Denmark (Innovationsfonden). As (co-)first or corresponding author, she has published her work in prestigious journals such as Cell, Nature, Nature Genetics, Blood, Journal of Hepatology, and Nature Communications.
 
 
 **Current Position**
@@ -143,11 +93,11 @@ Associate Professor, Department of Genetics and Biomedical Informatics, Zhongsha
 
 
 **Education/Training**
-- 2015/05-2017/12   PhD in Bioinformatics, University of Copenhagen, Supervisor： Profs. [Anders Krogh](https://research.ku.dk/search/result/?pure=en%2Fpersons%2Fanders-krogh(109cd77e-27eb-47b9-997f-eab877a0f429).html
+- 2015/05-2017/12   PhD in Bioinformatics, University of Copenhagen, Supervisor： Profs. [Anders Krogh](https://researchprofiles.ku.dk/en/persons/anders-krogh/).html
 ) & [Anders Albrechtsen](https://website.popgen.dk/)
-- 2012/09-2015/04   MSc in Bioinformatics, University of Copenhagen, Supervisor： Prof. [Anders Krogh](https://research.ku.dk/search/result/?pure=en%2Fpersons%2Fanders-krogh(109cd77e-27eb-47b9-997f-eab877a0f429).html
+- 2012/09-2015/04   MSc in Bioinformatics, University of Copenhagen, Supervisor： Prof. [Anders Krogh](https://researchprofiles.ku.dk/en/persons/anders-krogh/).html
 )
-- 2007/09-2011/07   BSc in Biology, Department of Life Science, Sun Yat-sen University
+- 2007/09-2011/07   BSc in Biology, School of Life Science, Sun Yat-sen University
 
 
 **Teaching**
@@ -166,6 +116,7 @@ As Principal Investigator
 - NSFC, General Program. Development and Application of Life-Course Mendelian Randomization Methods to Investigate the Origins of Health and Disease. Jan 2025–Dec 2028. Ongoing.
 - NSFC, Young Scientists Fund. Genome-Wide Association Studies Using Low-Coverage Sequencing Data. Jan 2020–Dec 2022. Completed.
 - Guangdong Provincial Major Talent Program, Young Talent Scheme. Development and Application of Methods for Large-Scale Healthcare Data Analysis. Sep 2025–Sep 2028. Ongoing.
+- Shenzhen Medical Research Fund, Public Health Research Program. Jan 2027–Dec 2030. Ongoing. 
 - Shenzhen Stable Support Program, General Project. Investigating the Causal Effects of Intrauterine Environmental Exposures on Child Growth and Development Using Intergenerational Mendelian Randomization. Sep 2022–Aug 2025. Completed.
 - Sun Yat-sen University “3510” Medical Innovation Leadership Program, Key Project under the Clinical Basic Research Scheme. Jan 2026–Dec 2030. Ongoing.
 - Sun Yat-sen University “Hundred Talents Program,” Start-up Grant. Jan 2021–Dec 2023. Completed.
@@ -195,24 +146,19 @@ As Participant
 15. Liu S#, Huang S#, Chen F#, Zhao L#, Yuan Y#, Francis S, Fang L, Li Z, Lin L, Liu R, Zhang Y, Xu H, Li S, Zhou Y, Liu Q, Walters R, Lin K, Ju J, Korneliussen T, Yang M, Fu Q, Wang J, Zhou L, Krogh A, Zhang H, Wang W, Chen Z, Yin Y, Yang H, Mao M, Shendure J, Wang J*, Albrechtsen A*, Jin X*, Nielsen R*, Xu X*. Genomic Analyses from Non-invasive Prenatal Testing Reveal Genetic Associations, Patterns of Viral Infections, and Chinese Population History. Cell. 2018
 
 **Patents** 
-1. Base Mutation Detection Method and Apparatus Based on Sequencing Data, and Storage Medium. 2023. PCT/CN2019/086972. Granted in China, Europe, the United States, Hong Kong, Saudi Arabia, Vietnam, and Malaysia.
+1. Base Mutation Detection Method and Apparatus Based on Sequencing Data, and Storage Medium. 2023. PCT/CN2019/086972. Granted in China, Hong Kong, Europe, the United States, Saudi Arabia, Vietnam, and Malaysia.
 2. Method and Apparatus for Variant Detection Based on Genome Assembly. 2015. ZL201510043793.2. Granted in China.
 3. Method, System, Computer Equipment, and Storage Medium for Predicting Stroke Prognosis. 2024119535280. Granted in China.
 4. Method, Apparatus, Storage Medium, and Product for Predicting Gestational Diabetes Risk. 2025101592122.
 
-**Invited Conference Presentations (Past Five Years, in Reverse Chronological Order)**
-1. Siyang Liu. “Intrahepatic cholestasis of pregnancy in East Asian populations may be linked to a historical HBV epidemic.” XXVIII International Bile Acid Meeting: Bile Acids in Health and Disease 2026. Vienna, Austria. July 3, 2026.
-2. Siyang Liu. “Mapping and characterizing the dynamic genetic architecture of over 100 gestational phenotypes in the Chinese population.” Interdisciplinary Forum on Public Health Frontiers, Child and Adolescent Health Branch, Chinese Preventive Medicine Association. Nanjing, China. May 2026.
-3. Siyang Liu. “Investigating the potential causal effects of the maternal intrauterine proteomic and metabolomic environment on autism in offspring using intergenerational Mendelian randomization.” Inaugural Symposium of the Environmental and Maternal–Child Health Committee, Chinese Environmental Mutagen Society. Nanjing, China. May 2026.
-4. Siyang Liu. “Developing and applying methods to elucidate the causes of maternal and infant diseases.” Third National Conference on Genome Informatics. Hangzhou, China. March 2026.
-5. Siyang Liu. “Elucidating the genetic and environmental determinants of maternal and infant diseases and traits using large-scale healthcare data.” 2025 National Symposium of the Functional Genomics and Systems Biology Branch. Changsha, China. April 2025.
-6. Siyang Liu. “Using sequencing data from non-invasive prenatal testing for medical genetics research.” 2024 National Symposium of the Genetics Society of China. Changsha, China. November 2024.
-7. Shiyao Cheng and Siyang Liu. “Developing and validating DISCO: An accurate and explainable machine learning model for predicting composite post-stroke outcomes.” 31st Workshop of the International Stroke Genetics Consortium. Los Angeles, United States. September 26, 2024.
-8. Siyang Liu. “STROMICS: Methods and advances in multi-omics research on stroke.” 10th Annual Conference of the Chinese Stroke Association and Tiantan International Stroke Conference. Beijing, China. June 14, 2024.
-9. Siyang Liu. “An atlas of quantitative trait loci for 100 gestational phenotypes.” 57th European Human Genetics Conference. Berlin, Germany. June 3, 2024.
-10. Siyang Liu. “Investigating the causal effect of inflammation on stroke recurrence using Mendelian randomization.” 30th Workshop of the International Stroke Genetics Consortium. Munich, Germany. April 24, 2024.
-11. Siyang Liu. “A multi-trait genome-wide association study of 34,394 Chinese women reveals the genetic architecture of plasma metabolites during pregnancy.” International Conference on Bioinformatics and Computational Biology. Hangzhou, China. April 22, 2023.
-
+**Invited International Conference Presentations (Past Five Years, in Reverse Chronological Order)**
+1. Siyang Liu, Utilizing Non-invasive Prenatal Test Sequencing Data for Medical Genetic Investigation, the 7th BCM-CUHK Joint Symposium in Clinical Genetics, Hongkong, China, Nov 8th 2026
+2. Siyang Liu. “Intrahepatic cholestasis of pregnancy in East Asian populations may be linked to a historical HBV epidemic.” XXVIII International Bile Acid Meeting: Bile Acids in Health and Disease 2026. Vienna, Austria. July 3, 2026.
+3. Shiyao Cheng and Siyang Liu. “Developing and validating DISCO: An accurate and explainable machine learning model for predicting composite post-stroke outcomes.” 31st Workshop of the International Stroke Genetics Consortium. Los Angeles, United States. September 26, 2024.
+4. Siyang Liu. “STROMICS: Methods and advances in multi-omics research on stroke.” 10th Annual Conference of the Chinese Stroke Association and Tiantan International Stroke Conference. Beijing, China. June 14, 2024.
+5. Siyang Liu. “An atlas of quantitative trait loci for 100 gestational phenotypes.” 57th European Human Genetics Conference. Berlin, Germany. June 3, 2024.
+6. Siyang Liu. “Investigating the causal effect of inflammation on stroke recurrence using Mendelian randomization.” 30th Workshop of the International Stroke Genetics Consortium. Munich, Germany. April 24, 2024.
+7. Siyang Liu. “A multi-trait genome-wide association study of 34,394 Chinese women reveals the genetic architecture of plasma metabolites during pregnancy.” International Conference on Bioinformatics and Computational Biology. Hangzhou, China. April 22, 2023.
 
 **Awards and Honors**
 - 2026 — Supervisor of an Outstanding Undergraduate Thesis, Sun Yat-sen University
@@ -225,8 +171,3 @@ As Participant
 - 2018 — Major Scientific Achievement Award, BGI-Shenzhen Life-Science Institute
 - 2012–2014 — Danish Government Scholarship
 - 2007–2010 — National Scholarship, China
-
-
-
-
-
